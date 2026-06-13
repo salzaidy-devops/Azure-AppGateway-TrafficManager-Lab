@@ -1,0 +1,21 @@
+# Terraform state and variable files
+*.tfvars
+*.tfstate
+*.tfstate.backup
+.terraform/
+**/.terraform/
+
+# Environment-specific generated files
+env-appgw-only/.terraform/
+env-appgw-only/all_outputs/
+env-appgw-only/Testing/
+env-appgw-only/.terraform.lock.hcl
+env-appgw-only/*.tfvars
+env-appgw-only/*.tfstate
+env-appgw-only/*.tfstate.backup
+env-appgw-only/terraform.tfplan
+
+env-appgw-with-tm/*.tfvars
+
+# Local notes folder
+Notes/
